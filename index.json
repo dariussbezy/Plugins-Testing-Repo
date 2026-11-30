@@ -3665,7 +3665,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "BellIcon",
       "channels": {
-        "latest": "1.1.9"
+        "latest": "1.1.10"
       },
       "versions": {
         "1.0.0": {
@@ -4030,154 +4030,11 @@
             },
             "discord": {}
           }
-        }
-      }
-    },
-    "dariuss.profile-theme-colors": {
-      "name": "Profile Colors Picker",
-      "description": "NITRO BOOST SUBSCRIBERS ONLY! Pick your profile's primary and secondary colors by hand, from ready-made pairs, from your banner, or with AI.",
-      "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
-      "icon": "PaletteIcon",
-      "channels": {
-        "latest": "1.6.0"
-      },
-      "versions": {
-        "1.0.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.0.0.zip",
-          "sha256": "a4b87c75b5df806854f42a8e4897e431d69e297c6b48751053ec43ebc32929bc",
-          "size": 9362,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
         },
-        "1.1.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.1.0.zip",
-          "sha256": "ecb6deface35adc5ed091c6f0aaa01ea9099b6143e4cb1205a8ded1c8d00f234",
-          "size": 11743,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.2.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.2.0.zip",
-          "sha256": "920ea99acda2fc699d12ed01f7429dddb83b2364feaf669a651dd87eeb858e2d",
-          "size": 12065,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.3.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.3.0.zip",
-          "sha256": "0bfb711940fcd8d9bee132ec0bf6a2aaa151051e2aea0e3467f96cbfa9b6b6cb",
-          "size": 12581,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.3.1": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.3.1.zip",
-          "sha256": "c7bcf2e54488688f7a0cdf2ee40d5a49668d2c8bc3efc1a09913770c88db8f13",
-          "size": 12881,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.3.2": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.3.2.zip",
-          "sha256": "eab3c442c813504a0c843a555ce33a3ec9a7e5f43a00d8551cbf1d05c84728db",
-          "size": 12922,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.4.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.4.0.zip",
-          "sha256": "14bf948d7c06d53c6abea6dcbd38acec76b777ddccd7a5875d2836f9c691e099",
-          "size": 13152,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.5.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.0.zip",
-          "sha256": "a21786a6e334a5f4d282461b90a61b44a6df858567332bf7911f76b50d47c45f",
-          "size": 16796,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.5.1": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.1.zip",
-          "sha256": "710e881dd23fbd16de4dc1a8faec3000c32695b979ee5a16d61fc6ff4317c0df",
-          "size": 17206,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.5.2": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.2.zip",
-          "sha256": "d5079c52575cd44f978a6df5c19f05d16f2a49a82d4e113d7532964f0a772e98",
-          "size": 17488,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.5.3": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.3.zip",
-          "sha256": "6f134daf71fd28f2c82e59b12773bd6736d98d2909d38bcb9dae5fcad7cba915",
-          "size": 17595,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.5.4": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.4.zip",
-          "sha256": "585e0bcc29494c48d9322445526936d9b8613dc43dea6e2f96ac45c177b3c6dc",
-          "size": 17759,
-          "dependencies": {
-            "valenced.api": {
-              "version": ">=1 <2"
-            },
-            "discord": {}
-          }
-        },
-        "1.6.0": {
-          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.6.0.zip",
-          "sha256": "99cda956ea3de2b6f379adb5f6ce5360edc4f8c24d010b6b7a4a5bb007db32e2",
-          "size": 21514,
+        "1.1.10": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.better-toasts@1.1.10.zip",
+          "sha256": "4397cab880cb889d9e29faa1c53eba82b40aa3a34e47ee14376f2e91f8a90dc2",
+          "size": 8297,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -4483,6 +4340,28 @@
       "description": "Experiment: a liquid glass lens that bends, splits and blurs what is behind it, drawn from a screen capture. Open its settings to try it and see how fast your phone captures the screen.",
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "SparklesIcon"
+    },
+    "dariuss.profile-colors-picker": {
+      "channels": {
+        "latest": "1.6.1"
+      },
+      "versions": {
+        "1.6.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-colors-picker@1.6.1.zip",
+          "sha256": "cf1df25c2285bcc9aa4549642320a61231f2d999009bfa19122ebaa9d23f142e",
+          "size": 21511,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
+        }
+      },
+      "name": "Profile Colors Picker",
+      "description": "NITRO BOOST SUBSCRIBERS ONLY! Pick your profile's primary and secondary colors by hand, from ready-made pairs, from your banner, or with AI.",
+      "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
+      "icon": "PaletteIcon"
     }
   }
 }
