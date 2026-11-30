@@ -9,7 +9,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ChatMarkUnreadIcon",
       "channels": {
-        "latest": "2.13.10"
+        "latest": "2.13.11"
       },
       "versions": {
         "2.0.5-beta": {
@@ -577,6 +577,17 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@2.13.10.zip",
           "sha256": "22616b56382e91e78f67307716f44fb47fb4e457d9b47543296cff1fad7706a6",
           "size": 31977,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
+        },
+        "2.13.11": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@2.13.11.zip",
+          "sha256": "dce1140286c6b4c23ac6d41f240b733d4fbd55247965c42fd241fe9a27250e6b",
+          "size": 35704,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -2729,6 +2740,17 @@
             },
             "discord": {}
           }
+        },
+        "2.0.12": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.music-controls@2.0.12.zip",
+          "sha256": "410da52122fa4fd2df5981573e247e84b52f24679464762ce90d03c8352842bb",
+          "size": 35076,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
         }
       },
       "name": "Music Controls",
@@ -2736,11 +2758,11 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "MusicIcon",
       "channels": {
-        "latest": "2.0.11"
+        "latest": "2.0.12"
       },
       "contributors": [
         "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
-        "kmmiio99o.dev <879393496627306587>"
+        "zaveqo <879393496627306587>"
       ]
     },
     "dariuss.performance-monitor": {
@@ -3643,7 +3665,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "BellIcon",
       "channels": {
-        "latest": "1.1.8"
+        "latest": "1.1.9"
       },
       "versions": {
         "1.0.0": {
@@ -3997,16 +4019,27 @@
             },
             "discord": {}
           }
+        },
+        "1.1.9": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.better-toasts@1.1.9.zip",
+          "sha256": "e11df49a7cb93ae759e52e2a0010a97e1e4561565ab4988861705191a4e38571",
+          "size": 8232,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
         }
       }
     },
     "dariuss.profile-theme-colors": {
-      "name": "Profile Theme Colors",
-      "description": "Pick your profile's primary and secondary colors by hand, from your banner, or with AI. Requires Nitro: Discord only saves profile colors for Nitro subscribers.",
+      "name": "Profile Colors Picker",
+      "description": "NITRO BOOST SUBSCRIBERS ONLY! Pick your profile's primary and secondary colors by hand, from ready-made pairs, from your banner, or with AI.",
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PaletteIcon",
       "channels": {
-        "latest": "1.5.4"
+        "latest": "1.6.0"
       },
       "versions": {
         "1.0.0": {
@@ -4134,6 +4167,17 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.5.4.zip",
           "sha256": "585e0bcc29494c48d9322445526936d9b8613dc43dea6e2f96ac45c177b3c6dc",
           "size": 17759,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
+        },
+        "1.6.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-theme-colors@1.6.0.zip",
+          "sha256": "99cda956ea3de2b6f379adb5f6ce5360edc4f8c24d010b6b7a4a5bb007db32e2",
+          "size": 21514,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
