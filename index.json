@@ -2773,6 +2773,17 @@
             },
             "discord": {}
           }
+        },
+        "2.2.4": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.music-controls@2.2.4.zip",
+          "sha256": "c9a8ef14c232fc84278e6e7538fa06cb00722d5f2a0e0f44acd9fc6683d4bc99",
+          "size": 34722,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {}
+          }
         }
       },
       "name": "Music Controls",
@@ -2780,7 +2791,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "MusicIcon",
       "channels": {
-        "latest": "2.2.3"
+        "latest": "2.2.4"
       },
       "contributors": [
         "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
