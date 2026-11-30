@@ -3066,6 +3066,21 @@
               "optional": true
             }
           }
+        },
+        "1.2.11": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.performance-monitor@1.2.11.zip",
+          "sha256": "9cb51e986d0d2047c458276a7ea8fea6d32b610cff464870f024e1da25288c39",
+          "size": 24757,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {},
+            "valenced.api.hidden": {
+              "version": "*",
+              "optional": true
+            }
+          }
         }
       },
       "name": "Performance Monitor",
@@ -3073,7 +3088,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "AnalyticsIcon",
       "channels": {
-        "latest": "1.2.10"
+        "latest": "1.2.11"
       }
     },
     "dariuss.bulk-downloads": {
