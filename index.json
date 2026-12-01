@@ -1085,14 +1085,9 @@
       "name": "Midnight Mobile",
       "description": "Midnight for Discord mobile, close to the desktop theme: navy surfaces over the original wallpaper, blue accents, Figtree and the moon logo.",
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
-      "contributors": [
-        "refact0r (original Midnight theme)",
-        "Font Awesome (moon icon)",
-        "Erik Kennedy (Figtree)"
-      ],
       "icon": "MoonIcon",
       "channels": {
-        "latest": "3.0.2"
+        "latest": "3.1.0"
       },
       "versions": {
         "1.0.2-beta": {
@@ -1351,6 +1346,23 @@
             },
             "valenced.settings.themes": {}
           }
+        },
+        "3.1.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.midnight-theme@3.1.0.zip",
+          "sha256": "d2e1dcf8938f273658fb27272238db36ed008a80826477954522f58ed096f7c7",
+          "size": 1933527,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            },
+            "valenced.settings.themes": {}
+          }
         }
       }
     },
@@ -1505,7 +1517,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "LanguageIcon",
       "channels": {
-        "latest": "2.4.2"
+        "latest": "2.4.3"
       },
       "versions": {
         "1.1.1-beta": {
@@ -1883,6 +1895,19 @@
               "version": "*"
             }
           }
+        },
+        "2.4.3": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.quick-translate@2.4.3.zip",
+          "sha256": "96aa135c8ca8ecb979706bfdfc764a4307e5c03ad782ace2a975ab653afeb053",
+          "size": 30308,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -2049,7 +2074,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "MicrophoneIcon",
       "channels": {
-        "latest": "2.2.2"
+        "latest": "2.2.3"
       },
       "versions": {
         "1.1.2-beta": {
@@ -2199,6 +2224,19 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.voice-messages-to-text@2.2.2.zip",
           "sha256": "173fba8a9f6394db8e42fa6670c1dc092a22f38ce0d5cf589aac623b1cd23da0",
           "size": 8498,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "2.2.3": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.voice-messages-to-text@2.2.3.zip",
+          "sha256": "71b972f9baf278e7d197703484af531d85bde19c7c7fe5880f8c0fbb6c44a3d9",
+          "size": 8579,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
