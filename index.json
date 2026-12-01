@@ -4747,6 +4747,19 @@
               "version": "*"
             }
           }
+        },
+        "1.0.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.image-editor@1.0.1.zip",
+          "sha256": "b35aa803ff5a9e9b39dac6d0ff2b23e87c6b382df25e3de0063a4e60bc0264fa",
+          "size": 27897,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       },
       "name": "Image Editor",
@@ -4754,7 +4767,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PencilIcon",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       }
     }
   }
