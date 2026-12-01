@@ -9,7 +9,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ChatMarkUnreadIcon",
       "channels": {
-        "latest": "2.13.11"
+        "latest": "3.1.1"
       },
       "versions": {
         "2.0.5-beta": {
@@ -594,6 +594,19 @@
             },
             "discord": {}
           }
+        },
+        "3.1.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.1.1.zip",
+          "sha256": "bbb1b6803b979d4852c592e7956f05c18336c7b50f744274af82a2648a412845",
+          "size": 33107,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -603,7 +616,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "AtIcon",
       "channels": {
-        "latest": "2.1.9"
+        "latest": "2.2.3"
       },
       "versions": {
         "2.0.2-beta": {
@@ -801,6 +814,22 @@
               "version": ">=2.13.0"
             }
           }
+        },
+        "2.2.3": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.ghost-ping-logger@2.2.3.zip",
+          "sha256": "01a9bc1975b2cd5b5a80221f0351c4fe65e41e08f98eab005c9a767397a9278b",
+          "size": 2888,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "dariuss.advanced-message-logger": {
+              "version": ">=2.13.0"
+            }
+          }
         }
       }
     },
@@ -810,7 +839,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "AtIcon",
       "channels": {
-        "latest": "2.2.10"
+        "latest": "2.3.2"
       },
       "versions": {
         "1.2.2-beta": {
@@ -1036,6 +1065,19 @@
             },
             "discord": {}
           }
+        },
+        "2.3.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.jump-to-ping@2.3.2.zip",
+          "sha256": "cc7e2e90d7d79ac3485012c0eb378b64f44d9a3e1477b82d962ebc566388dad7",
+          "size": 9813,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -1050,7 +1092,7 @@
       ],
       "icon": "MoonIcon",
       "channels": {
-        "latest": "2.2.11"
+        "latest": "3.0.2"
       },
       "versions": {
         "1.0.2-beta": {
@@ -1292,6 +1334,23 @@
             },
             "valenced.settings.themes": {}
           }
+        },
+        "3.0.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.midnight-theme@3.0.2.zip",
+          "sha256": "972e1a8c859fa1bd9b14ee84b33fcb8a7525c51f3de10df346666bfcf4c8e4ef",
+          "size": 14595,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            },
+            "valenced.settings.themes": {}
+          }
         }
       }
     },
@@ -1301,7 +1360,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PersonIcon",
       "channels": {
-        "latest": "2.1.8"
+        "latest": "2.2.2"
       },
       "versions": {
         "1.0.1": {
@@ -1424,6 +1483,19 @@
             },
             "discord": {}
           }
+        },
+        "2.2.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.no-tap-mention@2.2.2.zip",
+          "sha256": "d761ca79ac2b6c779fe2199d30c03e3a8062091ae616cf55323c3df674488086",
+          "size": 1775,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -1433,7 +1505,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "LanguageIcon",
       "channels": {
-        "latest": "2.3.7"
+        "latest": "2.4.2"
       },
       "versions": {
         "1.1.1-beta": {
@@ -1798,6 +1870,19 @@
             },
             "discord": {}
           }
+        },
+        "2.4.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.quick-translate@2.4.2.zip",
+          "sha256": "81cd79ad4b245216b9696da17eb8095c701f2fa1cab77289b4ffac5fd33d7a6e",
+          "size": 30279,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -1964,7 +2049,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "MicrophoneIcon",
       "channels": {
-        "latest": "2.1.8"
+        "latest": "2.2.2"
       },
       "versions": {
         "1.1.2-beta": {
@@ -2109,6 +2194,19 @@
             },
             "discord": {}
           }
+        },
+        "2.2.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.voice-messages-to-text@2.2.2.zip",
+          "sha256": "173fba8a9f6394db8e42fa6670c1dc092a22f38ce0d5cf589aac623b1cd23da0",
+          "size": 8498,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -2118,7 +2216,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "TrashIcon",
       "channels": {
-        "latest": "1.0.8"
+        "latest": "1.1.2"
       },
       "versions": {
         "1.0.0": {
@@ -2219,6 +2317,19 @@
             },
             "discord": {}
           }
+        },
+        "1.1.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.no-delete-confirmation@1.1.2.zip",
+          "sha256": "2ee6c66947a9751fee8585cab3a7e9046237c529bbf38a19e20a73f964df8790",
+          "size": 1829,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -2228,7 +2339,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "SettingsIcon",
       "channels": {
-        "latest": "1.0.12"
+        "latest": "1.2.1"
       },
       "versions": {
         "1.0.0": {
@@ -2372,6 +2483,19 @@
               "version": ">=1 <2"
             },
             "discord": {}
+          }
+        },
+        "1.2.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.message-actions@1.2.1.zip",
+          "sha256": "a9a11593314803c6aa305d51a7233e2b11d08bd15fb42b779fc3dbb2be9fd1a3",
+          "size": 7331,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
           }
         }
       }
@@ -2795,6 +2919,19 @@
             },
             "discord": {}
           }
+        },
+        "2.3.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.music-controls@2.3.1.zip",
+          "sha256": "bdc6b15159072f691921aaad9841370053aed14d22c4bad2a35b9ed17b9a787e",
+          "size": 32258,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       },
       "name": "Music Controls",
@@ -2802,7 +2939,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "MusicIcon",
       "channels": {
-        "latest": "2.2.5"
+        "latest": "2.3.1"
       },
       "contributors": [
         "coder.gg <1099039269391171765> (https://il1ll.github.io \"Website\") (https://github.com/il1ll \"GitHub\")",
@@ -3140,6 +3277,23 @@
               "optional": true
             }
           }
+        },
+        "1.4.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.performance-monitor@1.4.2.zip",
+          "sha256": "315b00956493f968c82de36b5c6bab9d63f5fbfc2e8cd1e26497ebe920fe96f8",
+          "size": 20259,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.hidden": {
+              "version": "*",
+              "optional": true
+            }
+          }
         }
       },
       "name": "Performance Monitor",
@@ -3147,7 +3301,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "AnalyticsIcon",
       "channels": {
-        "latest": "1.4.1"
+        "latest": "1.4.2"
       }
     },
     "dariuss.bulk-downloads": {
@@ -3156,7 +3310,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "DownloadIcon",
       "channels": {
-        "latest": "1.1.4"
+        "latest": "1.3.1"
       },
       "versions": {
         "1.0.0": {
@@ -3334,6 +3488,19 @@
             },
             "discord": {}
           }
+        },
+        "1.3.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.bulk-downloads@1.3.1.zip",
+          "sha256": "821a4c3ad8aed9229b674a16ea3b50d239cbafa07c9df71aadf9c812de4b30d4",
+          "size": 3636,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -3343,7 +3510,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "EyeIcon",
       "channels": {
-        "latest": "1.3.7"
+        "latest": "1.3.8"
       },
       "versions": {
         "1.0.0": {
@@ -3466,6 +3633,19 @@
             },
             "discord": {}
           }
+        },
+        "1.3.8": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.show-blocked@1.3.8.zip",
+          "sha256": "57ac600911f318269695dbcd94c7fb7a726584c9a4be701e8cf934df675a49ae",
+          "size": 2740,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -3475,7 +3655,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PaintPaletteIcon",
       "channels": {
-        "latest": "1.1.6"
+        "latest": "1.2.2"
       },
       "versions": {
         "1.0.0": {
@@ -3576,6 +3756,19 @@
             },
             "discord": {}
           }
+        },
+        "1.2.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.transparent-youbar@1.2.2.zip",
+          "sha256": "dcec0506cfdc3eae872a0b430307510c72fe0777b0c4876135dc4940967e63d3",
+          "size": 5010,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -3585,7 +3778,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "TimerIcon",
       "channels": {
-        "latest": "1.0.12"
+        "latest": "1.1.2"
       },
       "versions": {
         "1.0.0": {
@@ -3730,6 +3923,19 @@
             },
             "discord": {}
           }
+        },
+        "1.1.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.no-onboarding-delay@1.1.2.zip",
+          "sha256": "b3d29842769c77ee928dce251d61219ce550b70a5fef6547b894c2d4efef2167",
+          "size": 1922,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -3739,7 +3945,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "BellIcon",
       "channels": {
-        "latest": "1.1.10"
+        "latest": "1.1.11"
       },
       "versions": {
         "1.0.0": {
@@ -4115,6 +4321,19 @@
             },
             "discord": {}
           }
+        },
+        "1.1.11": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.better-toasts@1.1.11.zip",
+          "sha256": "2a46bb70dd0eb700c23a95241bc363e3654d2849e4606030a0a81be8429d0547",
+          "size": 5422,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -4124,7 +4343,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ReactionIcon",
       "channels": {
-        "latest": "2.2.6"
+        "latest": "2.2.7"
       },
       "versions": {
         "1.1.0": {
@@ -4291,6 +4510,19 @@
             },
             "discord": {}
           }
+        },
+        "2.2.7": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.custom-quick-reactions@2.2.7.zip",
+          "sha256": "1a27ad47dacc8047a70015af593d7a64f232d916249c528da03dc758645de5ce",
+          "size": 7594,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       }
     },
@@ -4417,7 +4649,7 @@
     },
     "dariuss.profile-colors-picker": {
       "channels": {
-        "latest": "1.6.1"
+        "latest": "1.6.3"
       },
       "versions": {
         "1.6.1": {
@@ -4429,6 +4661,19 @@
               "version": ">=1 <2"
             },
             "discord": {}
+          }
+        },
+        "1.6.3": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.profile-colors-picker@1.6.3.zip",
+          "sha256": "16d4bfe090001f57f520a9b859403dfbb7908668bc8fc2eaa7e6b39e8aa9b9b4",
+          "size": 18596,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
           }
         }
       },
