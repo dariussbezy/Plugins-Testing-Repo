@@ -4732,6 +4732,30 @@
       "description": "NITRO BOOST SUBSCRIBERS ONLY! Pick your profile's primary and secondary colors by hand, from ready-made pairs, from your banner, or with AI.",
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PaletteIcon"
+    },
+    "dariuss.image-editor": {
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.image-editor@1.0.0.zip",
+          "sha256": "b4c8363c1b2f98e08793eccce96bd64efc271ac4fd220ba9a301410eada7ea9b",
+          "size": 27893,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      },
+      "name": "Image Editor",
+      "description": "Draw on, crop and resize photos and GIFs before you send them. Tap a picked image in the chat bar, then Edit image.",
+      "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
+      "icon": "PencilIcon",
+      "channels": {
+        "latest": "1.0.0"
+      }
     }
   }
 }
