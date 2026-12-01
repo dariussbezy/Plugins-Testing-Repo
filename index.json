@@ -1337,8 +1337,8 @@
         },
         "3.0.2": {
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.midnight-theme@3.0.2.zip",
-          "sha256": "972e1a8c859fa1bd9b14ee84b33fcb8a7525c51f3de10df346666bfcf4c8e4ef",
-          "size": 14595,
+          "sha256": "9c9580edfc7da692d6cd1cb2583575db8f918feaebfb0f5bbdcc54521b8c8692",
+          "size": 1932673,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
