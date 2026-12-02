@@ -4860,6 +4860,30 @@
       "channels": {
         "latest": "1.1.2"
       }
+    },
+    "dariuss.message-presets": {
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.message-presets@1.0.0.zip",
+          "sha256": "2721729daa88c7bfe1f393e6219c832b8660f65dfc34dd6547af0b8c21996d04",
+          "size": 9065,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      },
+      "name": "Message Presets",
+      "description": "Make your own slash commands that send saved messages, with Discord formatting, links and fill-ins.",
+      "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
+      "icon": "SlashBoxIcon",
+      "channels": {
+        "latest": "1.0.0"
+      }
     }
   }
 }
