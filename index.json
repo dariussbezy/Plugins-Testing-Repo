@@ -4838,14 +4838,27 @@
               "version": "*"
             }
           }
+        },
+        "1.1.2": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.image-editor@1.1.2.zip",
+          "sha256": "56eefc5c2a7191b7610f52f6e0923d2d49459cb7d7b4e462fa20a705c0550bf6",
+          "size": 36726,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       },
       "name": "Image Editor",
-      "description": "Draw, write, add shapes, pixelate and crop photos and GIFs before you send them. Tap a picked image in the chat bar, then Edit image.",
+      "description": "Draw, write, add shapes, pixelate and crop photos and GIFs before you send them. Tap a picked image in the chat bar, then Edit Image.",
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "PencilIcon",
       "channels": {
-        "latest": "1.1.1"
+        "latest": "1.1.2"
       }
     }
   }
