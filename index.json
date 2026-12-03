@@ -4979,6 +4979,19 @@
               "version": "*"
             }
           }
+        },
+        "1.2.3": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.message-presets@1.2.3.zip",
+          "sha256": "99d6d299a89a897ba006c7ec220be32e04931d8edb90b5ea81f851bc71c591c9",
+          "size": 16533,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       },
       "name": "Message Presets",
@@ -4986,7 +4999,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "SlashBoxIcon",
       "channels": {
-        "latest": "1.2.2"
+        "latest": "1.2.3"
       }
     }
   }
