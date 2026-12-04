@@ -9,7 +9,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ChatMarkUnreadIcon",
       "channels": {
-        "latest": "3.3.8"
+        "latest": "3.3.9"
       },
       "versions": {
         "2.0.5-beta": {
@@ -755,6 +755,19 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.3.8.zip",
           "sha256": "938a53c249424a88d304a5e9e8e54d06ff973979b96ae886dec8972128dcc12d",
           "size": 36598,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.3.9": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.3.9.zip",
+          "sha256": "8a7b3839d644279045a71ba87c06c04b77fe6e8728c9c1354145aa6f48ec93e3",
+          "size": 36828,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
