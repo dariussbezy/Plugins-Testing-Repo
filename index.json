@@ -9,7 +9,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ChatMarkUnreadIcon",
       "channels": {
-        "latest": "3.4.2"
+        "latest": "3.5.1"
       },
       "versions": {
         "2.0.5-beta": {
@@ -859,6 +859,19 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.4.2.zip",
           "sha256": "15e913f4afa5327856b3756df2064174d8442db186739dd81684e1c0f6a551d5",
           "size": 37805,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.5.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.5.1.zip",
+          "sha256": "f1f86835d1592cdcdec6ff3dc715570d72d316ffed2be9a7ec75d69c08d83565",
+          "size": 38281,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -5325,6 +5338,30 @@
       "icon": "SlashBoxIcon",
       "channels": {
         "latest": "1.4.0"
+      }
+    },
+    "dariuss.youbar-buttons": {
+      "versions": {
+        "1.0.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.youbar-buttons@1.0.0.zip",
+          "sha256": "1da37ad2fab5aac11fa963cdb23afaf475cf34d2002940f35d5b5b43b3363cd8",
+          "size": 2519,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      },
+      "name": "YouBar Buttons",
+      "description": "Hide the YouBar buttons you do not want, Discord's own or the ones other plugins add. Works on Android and iOS.",
+      "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "1.0.0"
       }
     }
   }
