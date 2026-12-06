@@ -9,7 +9,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "ChatMarkUnreadIcon",
       "channels": {
-        "latest": "3.3.14"
+        "latest": "3.4.1"
       },
       "versions": {
         "2.0.5-beta": {
@@ -833,6 +833,19 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.3.14.zip",
           "sha256": "96b65e4bbca2676e2595643f657600ebfedcddf39db37ba8c8fa17a97d4c916b",
           "size": 37399,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "3.4.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.advanced-message-logger@3.4.1.zip",
+          "sha256": "7ab2151870b66d81a96a12fbcb3a1961fdbc53a97f851a29b51a8854643dab56",
+          "size": 37696,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
@@ -1764,7 +1777,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "LanguageIcon",
       "channels": {
-        "latest": "2.4.4"
+        "latest": "2.5.0"
       },
       "versions": {
         "1.1.1-beta": {
@@ -2160,6 +2173,19 @@
           "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.quick-translate@2.4.4.zip",
           "sha256": "a70ecd3709ff39ea484a0c611ba55ce0b8db67161cf180490fee4931daa3a08b",
           "size": 30340,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        },
+        "2.5.0": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.quick-translate@2.5.0.zip",
+          "sha256": "2c111c34c9af36e75b26a3aa8dbdf7ff5addcd88a314b13f40c47b3d60c80eff",
+          "size": 31351,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
