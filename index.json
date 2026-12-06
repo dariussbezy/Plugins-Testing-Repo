@@ -5354,6 +5354,19 @@
               "version": "*"
             }
           }
+        },
+        "1.0.1": {
+          "url": "https://raw.githubusercontent.com/dariussbezy/Plugins-Testing-Repo/main/pool/dariuss.youbar-buttons@1.0.1.zip",
+          "sha256": "714890ac782277c82154313657d02b682cd85b5e29bf4e0bd778a4784a00ceb4",
+          "size": 2677,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
         }
       },
       "name": "YouBar Buttons",
@@ -5361,7 +5374,7 @@
       "author": "dariussbezy <908767091522420817> (https://github.com/dariussbezy \"GitHub\")",
       "icon": "EyeSlashIcon",
       "channels": {
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       }
     }
   }
